@@ -3,3 +3,4 @@
 {"source":"user-event","type":"click","text":"A\n    \n      Mermaid diagrams in README.md\n      GitHub renders Mermaid natively — flowcharts, sequence diagrams, component trees appear as clean vector graphics right in the README. Zero extra files, always in sync with code.\n      \n        ```mermaid\n        flowchart LR\n          Input --> Canvas --> PNG\n        ```","choice":"a","id":null,"timestamp":1781201321744}
 {"type":"screen-added","file":"/Users/willson/typetowrite-polished/web/.superpowers/brainstorm/19127-1781201288/content/waiting-1.html"}
 {"type":"screen-added","file":"/Users/willson/typetowrite-polished/web/.superpowers/brainstorm/19127-1781201288/content/diagrams-preview.html"}
+{"type":"server-stopped","reason":"owner process exited"}
